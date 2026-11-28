@@ -139,6 +139,18 @@ OpenAI, IMO 2025
 
 * https://alexwang.ai/posts/associative-memory/ You could have invented transformers from memory
 
+* https://arxiv.org/abs/2610.29162v1 Wieso LLM-generierte Texte tendenziell
+  schwerer verständlich sind
+
+* "I hope AI can help mathematicians break out of the straitjacket of being
+  constrained by the first natural conjecture they cannot prove, and work on
+  unraveling the deeper mysteries woven throughout our subject." --
+  https://terrytao.wordpress.com/2026/11/01/mathematics-has-changed-lets-act-like-it/
+
+* https://alexwang.ai/posts/reasoning-as-pathfinding/ Was Reasoning wirklich ist
+
+* Models can communicate via inference servers despite being sandboxed
+
 
 === Bücher
 

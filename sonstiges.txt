@@ -921,3 +921,13 @@ https://opensourcelowtech.org/
 === Async
 
 https://cel.cs.brown.edu/blog/design-space-async-await/
+
+
+=== Blumenränder in LaTeX
+
+https://github.com/kevinraymond/florilegium
+
+
+=== Bewerbungsprozesse
+
+https://www.jobsearch.dev/
