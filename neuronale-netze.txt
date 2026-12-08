@@ -149,7 +149,12 @@ OpenAI, IMO 2025
 
 * https://alexwang.ai/posts/reasoning-as-pathfinding/ Was Reasoning wirklich ist
 
-* Models can communicate via inference servers despite being sandboxed
+* Paper: "Models can communicate via inference servers despite being sandboxed"
+
+* https://karpathy.github.io/2022/03/14/lecun1989/ Adam scheint eine gute
+  Standardwahl zu sein.
+
+* https://bespokelabs.ai/blog/how-models-explore-ideas
 
 
 === Bücher
